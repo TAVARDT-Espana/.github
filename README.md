@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://ag.tavardt.com/es/">
     <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
   </a>
@@ -36,6 +36,15 @@ Este repositorio actúa como el nodo central de distribución técnica y documen
 * [Hardening de Servidores PHP](https://ag.tavardt.com/es/ciberseguridad/correccion-vulnerabilidad-php-servidor/): Saneamiento de código heredado, resolución de inyecciones SQL y configuración endurecida de PHP-FPM.
 * [Protección de Certificados eMudhra](https://ag.tavardt.com/es/ciberseguridad/compromiso-certificados-emudhra/): Auditoría del ciclo de vida de claves criptográficas, revocación de certificados comprometidos y alineación con entidades certificadoras reconocidas.
 
+### Ingeniería Cloudflare y Seguridad Perimetral
+* [Central de Ingeniería Cloudflare](https://ag.tavardt.com/es/cloudflare/): Arquitectura completa en el edge, reducción global de latencia y gobernanza de firewall de aplicaciones web (WAF).
+* [Migración DNS sin Downtime y Firewall WAF](https://ag.tavardt.com/es/cloudflare/migracion-dns-waf/): Transición de nameservers con paridad BIND sin pérdida de registros, TLS 1.3 Full (Strict), reglas OWASP y DNSSEC.
+* [Optimización de Caché Edge y Tiered Cache](https://ag.tavardt.com/es/cloudflare/optimizacion-cache-edge/): Topología Tiered Cache para cache-hit superior al 85%, Cache Reserve en R2 y TTFB inferior a 150ms.
+* [Seguridad Zero Trust y Túneles Cloudflare](https://ag.tavardt.com/es/cloudflare/acceso-zero-trust/): Sustitución de VPNs lentas por Cloudflare Access, túneles cifrados cloudflared, SSO/MFA y postura de dispositivo.
+* [Ingeniería Cloudflare Workers y Serverless](https://ag.tavardt.com/es/cloudflare/ingenieria-workers/): Microservicios en Isolates V8 sin cold-start, enrutamiento Geo/ASN, Workers KV, base de datos D1 y Durable Objects.
+* [GTM Server-Side en Cloudflare Workers](https://ag.tavardt.com/es/cloudflare/gtm-server-side/): Etiquetado 100% first-party bajo subdominio apex, cookies HTTPOnly inmunes a bloqueadores y Meta CAPI / Google Ads S2S.
+* [Escudo Anti-DDoS para WordPress y LiteSpeed](https://ag.tavardt.com/es/cloudflare/wordpress-litespeed-ddos/): Ocultación de IP de origen, bloqueo de xmlrpc.php, defensa contra fuerza bruta en wp-login y mitigación HTTP Flood L7.
+
 ### Ingeniería Web y Arquitectura Cloud
 * [Desarrollo Web a Medida](https://ag.tavardt.com/es/diseno-web/desarrollo-web/): Aplicaciones web sin sobrecarga, renderizadas de forma estática y computadas en el borde para tiempos de respuesta inferiores a un segundo.
 * [Diseño Web Responsivo y Rendimiento Móvil](https://ag.tavardt.com/es/diseno-web/diseno-responsivo/): Interfaces fluidas adaptadas a cualquier viewport táctil, diseñadas para erradicar el desplazamiento visual acumulado y la latencia en móviles.
@@ -43,6 +52,15 @@ Este repositorio actúa como el nodo central de distribución técnica y documen
 * [Diseño UX y UI Corporativo](https://ag.tavardt.com/es/diseno-web/diseno-ux-ui/): Flujos de navegación orientados a la conversión, contrastes cromáticos accesibles (WCAG 2.1 AA) e ingeniería de microinteracciones.
 * [Estrategia de Contenidos y Arquitectura Semántica](https://ag.tavardt.com/es/diseno-web/estrategia-de-contenido/): Taxonomía técnica estructurada, narrativas de autoridad sectorial y arquitectura de contenidos optimizada para marcado schema.
 * [Mantenimiento Continuo y Soporte Edge](https://ag.tavardt.com/es/diseno-web/mantenimiento-soporte/): Monitorización de disponibilidad bajo acuerdos de nivel de servicio (SLA), aplicación proactiva de parches de seguridad y telemetría de rendimiento continuo.
+
+### Ingeniería WordPress Corporativa y Blindaje
+* [Central de Ingeniería WordPress](https://ag.tavardt.com/es/wordpress/): Arquitectura completa de producción, despliegue orientado a la seguridad y ajuste de alta disponibilidad para plataformas WordPress.
+* [Blindaje de Seguridad WordPress y Firewall WAF](https://ag.tavardt.com/es/wordpress/blindaje-seguridad-waf/): Ocultación de IP de origen, desactivación de XML-RPC, reglas OWASP Core Rule Set y protección zero-trust para wp-admin.
+* [Desarrollo WordPress a Medida y Gutenberg](https://ag.tavardt.com/es/wordpress/desarrollo-a-medida/): Arquitectura limpia en PHP 8.3+ y bloques nativos Gutenberg sin page builders pesados para Core Web Vitals superiores a 95.
+* [Mantenimiento Mensual WordPress y Soporte 24/7](https://ag.tavardt.com/es/wordpress/mantenimiento-mensual-soporte/): Actualizaciones aisladas en staging antes de producción, copias de seguridad diarias cifradas y monitorización con SLA.
+* [Migración a Cloud VPS para WordPress](https://ag.tavardt.com/es/wordpress/migracion-cloud-vps/): Migración zero-downtime a instancias Cloud VPS NVMe con Redis Object Cache y continuidad total de DNS y correo corporativo.
+* [Optimización de Velocidad WordPress y LiteSpeed](https://ag.tavardt.com/es/wordpress/optimizacion-velocidad-litespeed/): Configuración de OpenLiteSpeed/LiteSpeed Cache + ESI, QUIC/HTTP3, limpieza de base de datos y TTFB inferior a 200ms.
+* [Recuperación de Sitios WordPress Hackeados](https://ag.tavardt.com/es/wordpress/recuperacion-sitios-hackeados/): Aislamiento forense inmediato, verificación de hashes SHA-256 del Core/plugins, erradicación de backdoors y limpieza de alertas en Google Search Console.
 
 ### Publicidad Digital y Arquitectura de Adquisición
 * [Auditoría y Consultoría de Publicidad Digital](https://ag.tavardt.com/es/publicidad-digital/auditoria-consultoria/): Auditoría forense de desperdicio de inversión publicitaria, mecánicas de puja, fugas en embudos y modelos de atribución multitoque.
@@ -71,9 +89,14 @@ Este repositorio actúa como el nodo central de distribución técnica y documen
 ### Super Inteligencia Conversacional y Automatización
 * [Automatización de WhatsApp Business](https://ag.tavardt.com/es/super-intelligence/whatsapp/): Envío transaccional vía API oficial, cualificación autónoma de oportunidades comerciales y sincronización bidireccional con CRM.
 * [Infraestructura Operativa para Telegram](https://ag.tavardt.com/es/super-intelligence/telegram/): Canales seguros de notificación interna y bots para alertas operativas críticas en tiempo real.
-* [Flujos Conversacionales para Instagram DM](https://ag.tavardt.com/es/super-intelligence/instagram-dm/): Recepción estructurada de prospectos, lógica de cualificación y atención y calificación directa consultivas.
+* [Flujos Conversacionales para Instagram DM](https://ag.tavardt.com/es/super-intelligence/instagram-dm/): Recepción estructurada de prospectos, lógica de cualificación y agendamiento directo de reuniones consultivas.
 
+<<<<<<< HEAD
 ***
+=======
+
+---
+>>>>>>> 217341f (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Herramientas Propietarias de Diagnóstico Técnico
 
@@ -113,12 +136,12 @@ Todas las soluciones de ingeniería y despliegues gestionados en el perímetro d
 
 ***
 
-## 5. Contacto y Canales Institucionales
+## 5. Contacto y Consultas Institucionales
 
 * Portal Corporativo: [https://ag.tavardt.com/es/](https://ag.tavardt.com/es/)
 * Suite de Herramientas Técnicas: [https://tools.tavardt.com/es/](https://tools.tavardt.com/es/)
 * Correo Electrónico Institucional: [contact@tavardt.com](mailto:contact@tavardt.com)
-* Canal de Atención Directa: [Atención Directa con Sofia (WhatsApp)](https://wa.me/5584987721775?text=Hola%20Sofia,%20me%20pongo%20en%20contacto%20a%20trav%C3%A9s%20de%20la%20organizaci%C3%B3n%20GitHub%20de%20TAVARDT%20Espa%C3%B1a%20para%20entrar%20en%20contacto.)
+* Canal de Atención Directa: [Consulta Técnica Directa con Sofia (WhatsApp)](https://wa.me/5584987721775?text=Hola%20Sofia,%20me%20pongo%20en%20contacto%20a%20trav%C3%A9s%20de%20la%20organizaci%C3%B3n%20GitHub%20de%20TAVARDT%20Espa%C3%B1a%20para%20una%20consulta%20t%C3%A9cnica.)
 
 ***
 
