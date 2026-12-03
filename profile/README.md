@@ -91,12 +91,7 @@ Este repositorio actúa como el nodo central de distribución técnica y documen
 * [Infraestructura Operativa para Telegram](https://ag.tavardt.com/es/super-intelligence/telegram/): Canales seguros de notificación interna y bots para alertas operativas críticas en tiempo real.
 * [Flujos Conversacionales para Instagram DM](https://ag.tavardt.com/es/super-intelligence/instagram-dm/): Recepción estructurada de prospectos, lógica de cualificación y agendamiento directo de reuniones consultivas.
 
-<<<<<<< HEAD
 ***
-=======
-
----
->>>>>>> 217341f (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Herramientas Propietarias de Diagnóstico Técnico
 
