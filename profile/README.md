@@ -140,4 +140,4 @@ Todas las soluciones de ingeniería y despliegues gestionados en el perímetro d
 
 ***
 
-© 2026 TAVARDT. Todos los derechos reservados.
+© 2027 TAVARDT. Todos los derechos reservados.
